@@ -5,6 +5,7 @@ import android.app.Activity
 import android.app.AlarmManager
 import android.app.DatePickerDialog
 import android.app.TimePickerDialog
+import android.content.Context
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.net.Uri
@@ -479,16 +480,16 @@ private fun nextHour(): Long =
     }.timeInMillis
 
 private fun showDateTimePicker(
-    activity: Activity,
+    context: Context,
     initialTime: Long,
     onPicked: (Long) -> Unit,
 ) {
     val initial = Calendar.getInstance().apply { timeInMillis = initialTime }
     DatePickerDialog(
-        activity,
+        context,
         { _, year, month, day ->
             TimePickerDialog(
-                activity,
+                context,
                 { _, hour, minute ->
                     val picked = Calendar.getInstance().apply {
                         set(Calendar.YEAR, year)
@@ -503,7 +504,7 @@ private fun showDateTimePicker(
                 },
                 initial.get(Calendar.HOUR_OF_DAY),
                 initial.get(Calendar.MINUTE),
-                android.text.format.DateFormat.is24HourFormat(activity),
+                android.text.format.DateFormat.is24HourFormat(context),
             ).show()
         },
         initial.get(Calendar.YEAR),
