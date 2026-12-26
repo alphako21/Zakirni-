@@ -30,6 +30,10 @@ sdkmanager --sdk_root="$ANDROID_HOME" \
 
 The APK is written to `app/build/outputs/apk/debug/app-debug.apk`. The project targets Android 8.0 (API 26). Android Studio can also open the project and install the same SDK packages through SDK Manager.
 
+## Continuous integration
+
+GitHub Actions runs Gradle checks and assembles the debug APK on pushes, pull requests, and manual dispatches. Successful runs publish `app-debug.apk` as the `zakirni-debug-apk` workflow artifact.
+
 ## Multilingual assistant integration
 
 The app currently uses the Android system speech recognizer and a structured reminder form. `AiAssistant` defines the provider boundary for a future OpenAI-backed, free-form assistant, but no provider is connected or called. Supporting arbitrary-language conversation requires implementing a secure backend/authentication path and reviewing its data-handling policy; API secrets should not be embedded in the Android app.
