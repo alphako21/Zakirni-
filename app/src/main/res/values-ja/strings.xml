@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Zakirni</string>
+    <string name="greeting">こんにちは</string>
+    <string name="today_title">今日の予定をひと目で</string>
+    <string name="today_subtitle">少し整理するだけで、大切なことに集中できます。</string>
+    <string name="new_reminder">新しいリマインダー</string>
+    <string name="reminder_hint">何を覚えておきますか？</string>
+    <string name="date_time">日時</string>
+    <string name="add_reminder">リマインダーを追加</string>
+    <string name="today_filter">今日</string>
+    <string name="upcoming_filter">これから</string>
+    <string name="done_filter">完了</string>
+    <string name="your_reminders">リマインダー</string>
+    <string name="empty_reminders">まだ予定はありません。リマインダーを追加しましょう。</string>
+    <string name="delete_reminder">リマインダーを削除</string>
+    <string name="voice_input">音声で入力</string>
+    <string name="reminder_channel">リマインダー</string>
+    <string name="reminder_channel_description">予定したリマインダーの通知</string>
+    <string name="reminder_notification_title">Zakirni リマインダー</string>
+    <string name="task_completed">リマインダー完了</string>
+    <string name="select_time">日時を選択</string>
+    <string name="permission_message">予定どおり通知を受け取るには、通知を許可してください。</string>
+</resources>

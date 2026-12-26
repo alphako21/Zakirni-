@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Zakirni</string>
+    <string name="greeting">Hola</string>
+    <string name="today_title">Tu día, de un vistazo</string>
+    <string name="today_subtitle">Un poco de organización deja espacio para lo importante.</string>
+    <string name="new_reminder">Nuevo recordatorio</string>
+    <string name="reminder_hint">¿Qué quieres recordar?</string>
+    <string name="date_time">Fecha y hora</string>
+    <string name="add_reminder">Añadir recordatorio</string>
+    <string name="today_filter">Hoy</string>
+    <string name="upcoming_filter">Próximos</string>
+    <string name="done_filter">Hechos</string>
+    <string name="your_reminders">Tus recordatorios</string>
+    <string name="empty_reminders">Aún no hay nada. Añade un recordatorio para empezar.</string>
+    <string name="delete_reminder">Eliminar recordatorio</string>
+    <string name="voice_input">Dicta tu recordatorio</string>
+    <string name="reminder_channel">Recordatorios</string>
+    <string name="reminder_channel_description">Notificaciones de tus recordatorios programados</string>
+    <string name="reminder_notification_title">Recordatorio de Zakirni</string>
+    <string name="task_completed">Recordatorio completado</string>
+    <string name="select_time">Elegir fecha y hora</string>
+    <string name="permission_message">Permite las notificaciones para recibir tus recordatorios a tiempo.</string>
+</resources>

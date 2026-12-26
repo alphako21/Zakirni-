@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Zakirni</string>
+    <string name="greeting">Olá</string>
+    <string name="today_title">Seu dia em um olhar</string>
+    <string name="today_subtitle">Um pouco de organização abre espaço para o que importa.</string>
+    <string name="new_reminder">Novo lembrete</string>
+    <string name="reminder_hint">O que você quer lembrar?</string>
+    <string name="date_time">Data e hora</string>
+    <string name="add_reminder">Adicionar lembrete</string>
+    <string name="today_filter">Hoje</string>
+    <string name="upcoming_filter">Próximos</string>
+    <string name="done_filter">Concluídos</string>
+    <string name="your_reminders">Seus lembretes</string>
+    <string name="empty_reminders">Nada por aqui ainda. Adicione um lembrete para começar.</string>
+    <string name="delete_reminder">Excluir lembrete</string>
+    <string name="voice_input">Dite seu lembrete</string>
+    <string name="reminder_channel">Lembretes</string>
+    <string name="reminder_channel_description">Notificações dos lembretes agendados</string>
+    <string name="reminder_notification_title">Lembrete Zakirni</string>
+    <string name="task_completed">Lembrete concluído</string>
+    <string name="select_time">Escolher data e hora</string>
+    <string name="permission_message">Permita notificações para receber seus lembretes no horário.</string>
+</resources>
