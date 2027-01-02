@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Zakirni</string>
+    <string name="greeting">你好</string>
+    <string name="today_title">一眼掌握今天</string>
+    <string name="today_subtitle">稍作规划，为重要的事情留出空间。</string>
+    <string name="new_reminder">新建提醒</string>
+    <string name="reminder_hint">你想记住什么？</string>
+    <string name="date_time">日期和时间</string>
+    <string name="add_reminder">添加提醒</string>
+    <string name="today_filter">今天</string>
+    <string name="upcoming_filter">即将到来</string>
+    <string name="done_filter">已完成</string>
+    <string name="your_reminders">你的提醒</string>
+    <string name="empty_reminders">这里还没有内容，添加提醒即可开始。</string>
+    <string name="delete_reminder">删除提醒</string>
+    <string name="voice_input">语音输入提醒</string>
+    <string name="reminder_channel">提醒</string>
+    <string name="reminder_channel_description">已安排提醒的通知</string>
+    <string name="reminder_notification_title">Zakirni 提醒</string>
+    <string name="task_completed">提醒已完成</string>
+    <string name="select_time">选择日期和时间</string>
+    <string name="permission_message">请允许通知，以便按时收到提醒。</string>
+</resources>
